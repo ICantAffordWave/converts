@@ -2732,6 +2732,7 @@ local bg=Instance.new("BodyGyro")
 
 
 ------------------
+local RunService = game:GetService("RunService")
 function swait(num)
 	if num == 0 or num == nil then
 		return RunService.RenderStepped:Wait()
